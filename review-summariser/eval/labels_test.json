@@ -1,0 +1,745 @@
+{
+ "R041": {
+  "themes": [
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R042": {
+  "themes": [
+   "condition",
+   "location",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "condition",
+   "room",
+   "value"
+  ]
+ },
+ "R043": {
+  "themes": [
+   "food",
+   "location",
+   "noise",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "food",
+   "noise",
+   "room",
+   "value"
+  ]
+ },
+ "R044": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "amenities",
+   "condition",
+   "room"
+  ]
+ },
+ "R045": {
+  "themes": [
+   "amenities",
+   "checkin",
+   "cleanliness",
+   "condition",
+   "food",
+   "noise",
+   "room"
+  ],
+  "complaints": [
+   "condition",
+   "food",
+   "noise",
+   "room"
+  ]
+ },
+ "R046": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "food",
+   "location",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R047": {
+  "themes": [
+   "noise",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "noise",
+   "room",
+   "staff"
+  ]
+ },
+ "R048": {
+  "themes": [
+   "location",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R049": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "location",
+   "staff"
+  ],
+  "complaints": [
+   "amenities"
+  ]
+ },
+ "R050": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "cleanliness",
+   "room"
+  ]
+ },
+ "R051": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "location",
+   "noise"
+  ],
+  "complaints": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "location",
+   "noise"
+  ]
+ },
+ "R052": {
+  "themes": [
+   "food",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "food",
+   "staff",
+   "value"
+  ]
+ },
+ "R053": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "noise",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "noise",
+   "room",
+   "staff",
+   "value"
+  ]
+ },
+ "R054": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "food",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R055": {
+  "themes": [
+   "amenities",
+   "food",
+   "location",
+   "room"
+  ],
+  "complaints": []
+ },
+ "R056": {
+  "themes": [
+   "condition",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "condition"
+  ]
+ },
+ "R057": {
+  "themes": [
+   "staff"
+  ],
+  "complaints": [
+   "staff"
+  ]
+ },
+ "R058": {
+  "themes": [
+   "amenities",
+   "checkin",
+   "condition",
+   "location",
+   "room",
+   "value"
+  ],
+  "complaints": [
+   "condition",
+   "room"
+  ]
+ },
+ "R059": {
+  "themes": [
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R060": {
+  "themes": [
+   "cleanliness",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "food",
+   "staff"
+  ]
+ },
+ "R061": {
+  "themes": [
+   "amenities",
+   "food",
+   "location"
+  ],
+  "complaints": []
+ },
+ "R062": {
+  "themes": [
+   "cleanliness",
+   "condition",
+   "location",
+   "noise",
+   "room",
+   "value"
+  ],
+  "complaints": [
+   "cleanliness",
+   "condition",
+   "noise",
+   "room"
+  ]
+ },
+ "R063": {
+  "themes": [
+   "condition",
+   "location",
+   "noise",
+   "room",
+   "value"
+  ],
+  "complaints": []
+ },
+ "R064": {
+  "themes": [
+   "condition",
+   "location",
+   "noise",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "condition",
+   "noise",
+   "room",
+   "staff"
+  ]
+ },
+ "R065": {
+  "themes": [
+   "amenities",
+   "condition",
+   "location",
+   "noise",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "amenities",
+   "condition",
+   "noise",
+   "room"
+  ]
+ },
+ "R066": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "amenities",
+   "cleanliness",
+   "staff",
+   "value"
+  ]
+ },
+ "R067": {
+  "themes": [
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "staff"
+  ]
+ },
+ "R068": {
+  "themes": [
+   "checkin",
+   "cleanliness",
+   "condition",
+   "location",
+   "noise",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "checkin",
+   "cleanliness",
+   "condition",
+   "noise",
+   "room",
+   "staff"
+  ]
+ },
+ "R069": {
+  "themes": [
+   "checkin",
+   "cleanliness",
+   "condition",
+   "location",
+   "noise",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R070": {
+  "themes": [
+   "cleanliness",
+   "condition",
+   "location",
+   "noise",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "cleanliness",
+   "condition",
+   "location",
+   "noise"
+  ]
+ },
+ "R071": {
+  "themes": [
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R072": {
+  "themes": [
+   "cleanliness",
+   "staff"
+  ],
+  "complaints": [
+   "cleanliness"
+  ]
+ },
+ "R073": {
+  "themes": [
+   "checkin",
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "checkin",
+   "staff"
+  ]
+ },
+ "R074": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R075": {
+  "themes": [
+   "amenities",
+   "checkin",
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "staff",
+   "value"
+  ],
+  "complaints": []
+ },
+ "R076": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "food",
+   "location",
+   "noise",
+   "room",
+   "value"
+  ],
+  "complaints": [
+   "amenities"
+  ]
+ },
+ "R077": {
+  "themes": [
+   "cleanliness",
+   "location",
+   "staff"
+  ],
+  "complaints": [
+   "location"
+  ]
+ },
+ "R078": {
+  "themes": [
+   "checkin",
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "room",
+   "value"
+  ],
+  "complaints": [
+   "condition",
+   "room",
+   "value"
+  ]
+ },
+ "R079": {
+  "themes": [
+   "cleanliness",
+   "food",
+   "location",
+   "room",
+   "staff",
+   "value"
+  ],
+  "complaints": [
+   "value"
+  ]
+ },
+ "R080": {
+  "themes": [
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "room"
+  ]
+ },
+ "R081": {
+  "themes": [
+   "amenities",
+   "condition",
+   "location",
+   "noise",
+   "room"
+  ],
+  "complaints": [
+   "condition",
+   "noise",
+   "room"
+  ]
+ },
+ "R082": {
+  "themes": [
+   "cleanliness",
+   "condition",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "condition"
+  ]
+ },
+ "R083": {
+  "themes": [
+   "condition",
+   "noise",
+   "room"
+  ],
+  "complaints": [
+   "condition",
+   "noise",
+   "room"
+  ]
+ },
+ "R084": {
+  "themes": [
+   "amenities",
+   "checkin",
+   "cleanliness",
+   "condition",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "room"
+  ]
+ },
+ "R085": {
+  "themes": [
+   "amenities",
+   "food",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R086": {
+  "themes": [
+   "amenities",
+   "checkin",
+   "condition",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R087": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "food",
+   "staff"
+  ],
+  "complaints": [
+   "cleanliness"
+  ]
+ },
+ "R088": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "food",
+   "location",
+   "noise",
+   "room",
+   "value"
+  ],
+  "complaints": []
+ },
+ "R089": {
+  "themes": [
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R090": {
+  "themes": [
+   "cleanliness",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ },
+ "R091": {
+  "themes": [
+   "amenities",
+   "checkin",
+   "location",
+   "noise",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "room"
+  ]
+ },
+ "R092": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "condition",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "cleanliness",
+   "condition",
+   "room",
+   "staff"
+  ]
+ },
+ "R093": {
+  "themes": [
+   "food",
+   "staff"
+  ],
+  "complaints": [
+   "food",
+   "staff"
+  ]
+ },
+ "R094": {
+  "themes": [
+   "amenities",
+   "condition",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "amenities",
+   "condition",
+   "room",
+   "staff"
+  ]
+ },
+ "R095": {
+  "themes": [
+   "amenities",
+   "food",
+   "location",
+   "value"
+  ],
+  "complaints": []
+ },
+ "R096": {
+  "themes": [
+   "amenities",
+   "food",
+   "location",
+   "noise",
+   "room"
+  ],
+  "complaints": [
+   "amenities",
+   "food",
+   "noise"
+  ]
+ },
+ "R097": {
+  "themes": [
+   "amenities",
+   "condition",
+   "food",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "amenities",
+   "condition",
+   "food",
+   "room",
+   "staff"
+  ]
+ },
+ "R098": {
+  "themes": [
+   "amenities",
+   "cleanliness",
+   "noise",
+   "room",
+   "staff"
+  ],
+  "complaints": [
+   "amenities",
+   "cleanliness",
+   "noise",
+   "staff"
+  ]
+ },
+ "R099": {
+  "themes": [
+   "checkin",
+   "condition",
+   "value"
+  ],
+  "complaints": [
+   "checkin"
+  ]
+ },
+ "R100": {
+  "themes": [
+   "cleanliness",
+   "food",
+   "location",
+   "room",
+   "staff"
+  ],
+  "complaints": []
+ }
+}

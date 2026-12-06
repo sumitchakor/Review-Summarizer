@@ -1,0 +1,12 @@
+# Names of real people found in the reviews, removed from every report and reply.
+# Checked by reading all 100 reviews. Add a line for each new name.
+Samantha
+Mike M.
+Sarah
+Lynetta
+Renee
+Noel Silvers
+Elizabeth Hansen
+AmnnMara Gayle
+Jesse
+Troy

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review replies - approval</title>
+<style>
+  :root { --ink:#1d2330; --muted:#5d6678; --line:#dfe3ea; --bg:#f6f7f9; --accent:#1f4e79; --neg:#c8553d; --pos:#3b7d5c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); padding:12px 20px; z-index:2; }
+  .bar { max-width:1000px; margin:0 auto; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  h1 { font-size:1.15rem; margin:0 12px 0 0; }
+  .stat { font-size:.9rem; color:var(--muted); }
+  .stat b { color:var(--ink); }
+  select, button { font:inherit; font-size:.9rem; padding:7px 12px; border-radius:7px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button.ok { background:var(--pos); border-color:var(--pos); color:#fff; }
+  button:disabled { opacity:.5; cursor:default; }
+  .spacer { flex:1; }
+  main { max-width:1000px; margin:0 auto; padding:20px; }
+  .item { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:16px; }
+  .item.approved { border-left:5px solid var(--pos); } .item.rejected { border-left:5px solid var(--neg); opacity:.75; }
+  .top { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  .rid { font-weight:600; } .stars { color:#b7791f; letter-spacing:1px; }
+  .status { margin-left:auto; font-size:.8rem; padding:2px 9px; border-radius:999px; background:#eef0f4; }
+  .status.approved { background:#e3f1e8; } .status.rejected { background:#f8e5e0; }
+  .title { font-weight:600; margin:8px 0 4px; }
+  .review { color:#30384a; line-height:1.5; font-size:.93rem; }
+  .chips { margin:10px 0; display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { font-size:.78rem; padding:2px 9px; border-radius:999px; border:1px solid var(--line); }
+  .chip.c { border-color:var(--neg); color:var(--neg); } .chip.p { border-color:var(--pos); color:var(--pos); }
+  textarea { width:100%; min-height:190px; font:inherit; font-size:.93rem; line-height:1.45; padding:10px; border:1px solid var(--line); border-radius:8px; }
+  .checks { list-style:none; padding:0; margin:8px 0; font-size:.85rem; columns:2; }
+  .checks li { margin:2px 0; break-inside:avoid; }
+  .fail { color:var(--neg); font-weight:600; }
+  .actions { display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; }
+  .note { font-size:.82rem; color:var(--muted); font-style:italic; margin-top:6px; }
+  details { font-size:.85rem; color:var(--muted); margin-top:6px; }
+  .toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--ink); color:#fff; padding:10px 16px; border-radius:8px; display:none; }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1>Review replies: approval</h1>
+  <span class="stat">Pending <b id="nP">0</b></span>
+  <span class="stat">Approved <b id="nA">0</b></span>
+  <span class="stat">Rejected <b id="nR">0</b></span>
+  <span class="spacer"></span>
+  <select id="filter" aria-label="Show">
+    <option value="pending">Pending</option><option value="approved">Approved</option>
+    <option value="rejected">Rejected</option><option value="all">All</option>
+  </select>
+  <a href="/summary" target="_blank"><button type="button">Theme summary</button></a>
+  <button type="button" class="primary" id="export">Export approved</button>
+</div></header>
+<main id="list"></main>
+<div class="toast" id="toast"></div>
+<script>
+const LABEL = {cleanliness:"Cleanliness", staff:"Staff & service", checkin:"Check-in & booking", noise:"Noise & sleep",
+  room:"Room & comfort", condition:"Building condition", amenities:"Facilities & amenities", food:"Food & drink",
+  value:"Value for money", location:"Location"};
+let records = [];
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function toast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block"; setTimeout(() => t.style.display = "none", 2500); }
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)} : {});
+  return {ok: r.ok, data: await r.json()};
+}
+
+function renderChecks(ul, checks) {
+  ul.textContent = "";
+  checks.forEach(c => {
+    const li = el("li", c.passed ? "" : "fail", (c.passed ? "✓ " : "✗ ") + c.check + (c.passed ? "" : " - " + c.detail));
+    ul.appendChild(li);
+  });
+}
+
+function card(r) {
+  const box = el("div", "item " + r.status);
+  const top = el("div", "top");
+  top.appendChild(el("span", "rid", r.review_id));
+  top.appendChild(el("span", "stars", "★".repeat(r.rating) + "☆".repeat(5 - r.rating)));
+  top.appendChild(el("span", "status " + r.status, r.status));
+  box.appendChild(top);
+  box.appendChild(el("div", "title", r.title));
+  box.appendChild(el("div", "review", r.text));
+
+  const chips = el("div", "chips");
+  r.complaints.forEach(t => chips.appendChild(el("span", "chip c", "Complaint: " + LABEL[t])));
+  r.praise.forEach(t => chips.appendChild(el("span", "chip p", "Praise: " + LABEL[t])));
+  box.appendChild(chips);
+
+  const ev = el("details"); ev.appendChild(el("summary", null, "Why these themes? (evidence)"));
+  r.evidence.forEach(e => ev.appendChild(el("div", null, Object.entries(e.sentiment).map(([t, s]) => LABEL[t] + " (" + (s > 0 ? "praise" : s < 0 ? "complaint" : "neutral") + ")").join(", ") + ':  "' + e.text + '"')));
+  box.appendChild(ev);
+
+  const ta = el("textarea"); ta.value = r.status === "approved" ? r.final_reply : r.draft;
+  ta.setAttribute("aria-label", "Reply to " + r.review_id);
+  ta.disabled = r.status !== "pending";
+  box.appendChild(ta);
+  const ul = el("ul", "checks"); renderChecks(ul, r.checks); box.appendChild(ul);
+  if (r.note) box.appendChild(el("div", "note", r.note));
+  box.appendChild(el("div", "note", "Draft source: " + r.draft_source + ". Check the themes above against the review before approving."));
+
+  let timer;
+  ta.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(async () => {
+    const res = await api("/api/check", {review_id: r.review_id, text: ta.value});
+    renderChecks(ul, res.data.checks); approve.disabled = !res.data.passed; }, 300); });
+
+  const actions = el("div", "actions");
+  const approve = el("button", "ok", "Approve"); approve.disabled = !r.checks_passed;
+  const reject = el("button", null, "Reject");
+  const reset = el("button", null, "Undo decision");
+  approve.onclick = () => decide(r.review_id, "approve", ta.value);
+  reject.onclick = () => decide(r.review_id, "reject", ta.value);
+  reset.onclick = () => decide(r.review_id, "reset", ta.value);
+  if (r.status === "pending") { actions.appendChild(approve); actions.appendChild(reject); } else { actions.appendChild(reset); }
+  box.appendChild(actions);
+  return box;
+}
+
+function render() {
+  const f = document.getElementById("filter").value;
+  const list = document.getElementById("list"); list.textContent = "";
+  const shown = records.filter(r => f === "all" || r.status === f).sort((a, b) => a.rating - b.rating || a.review_id.localeCompare(b.review_id));
+  if (!shown.length) list.appendChild(el("p", "stat", "Nothing here."));
+  shown.forEach(r => list.appendChild(card(r)));
+  document.getElementById("nP").textContent = records.filter(r => r.status === "pending").length;
+  document.getElementById("nA").textContent = records.filter(r => r.status === "approved").length;
+  document.getElementById("nR").textContent = records.filter(r => r.status === "rejected").length;
+}
+
+async function decide(id, action, text) {
+  const res = await api("/api/decision", {review_id: id, action, text});
+  if (!res.ok) { toast(res.data.error || "Could not save"); return; }
+  records = records.map(r => r.review_id === id ? res.data : r);
+  render(); toast(id + ": " + ({approve:"approved", reject:"rejected", reset:"back to pending"})[action]);
+}
+
+document.getElementById("filter").onchange = render;
+document.getElementById("export").onclick = async () => {
+  const res = await api("/api/export", {});
+  toast(res.data.exported + " approved replies saved to " + res.data.file);
+};
+api("/api/drafts").then(res => { records = res.data; render(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+review_id,split,rating,themes_labelled,themes_found,complaints_labelled,complaints_found,complaints_right,missed,extra
+R001,dev,3,amenities checkin cleanliness location noise staff,cleanliness staff checkin noise room amenities food value location,amenities noise staff,amenities food location noise staff value,WRONG,,food location value
+R002,dev,3,amenities location noise room staff value,staff noise room amenities value location,amenities room,amenities room,RIGHT,,
+R003,dev,1,checkin condition noise room staff,staff checkin noise room condition,checkin condition noise room staff,checkin condition noise room staff,RIGHT,,
+R004,dev,2,cleanliness condition,cleanliness condition amenities,cleanliness condition,amenities cleanliness condition,WRONG,,amenities
+R005,dev,5,amenities room staff,staff room amenities food location,,,RIGHT,,
+R006,dev,1,cleanliness room,cleanliness room condition amenities,cleanliness room,amenities cleanliness condition room,WRONG,,amenities condition
+R007,dev,5,amenities checkin noise room staff,staff checkin noise room amenities location,,location,WRONG,,location
+R008,dev,1,amenities checkin cleanliness room staff,cleanliness staff checkin noise room amenities location,checkin cleanliness room,checkin cleanliness noise room,WRONG,,noise
+R009,dev,5,condition food noise room staff,staff noise room condition food,,,RIGHT,,
+R010,dev,4,amenities cleanliness condition food location noise room,cleanliness staff noise room condition amenities food location,amenities condition,amenities condition room,WRONG,,room
+R011,dev,1,checkin cleanliness room,cleanliness checkin room amenities value,checkin cleanliness room,amenities checkin cleanliness room value,WRONG,,amenities value
+R012,dev,2,cleanliness condition staff,cleanliness staff room condition,condition staff,condition room staff,WRONG,,room
+R013,dev,3,cleanliness location room staff,cleanliness staff room amenities location,cleanliness location,cleanliness location room,WRONG,,room
+R014,dev,1,cleanliness location noise,cleanliness noise room value location,cleanliness noise,cleanliness noise room value,WRONG,,room value
+R015,dev,4,cleanliness condition location noise room staff value,cleanliness staff noise room condition value location,condition noise room,condition location noise room value,WRONG,,location value
+R016,dev,2,amenities cleanliness condition location noise room staff,cleanliness staff noise room condition amenities location,cleanliness condition location room,cleanliness condition location room,RIGHT,,
+R017,dev,4,condition location noise room staff value,noise room condition food value location,noise room,noise room,RIGHT,,
+R018,dev,3,amenities checkin cleanliness food location room,cleanliness checkin room amenities food location,amenities checkin food location room,amenities checkin location room,WRONG,food,
+R019,dev,2,amenities cleanliness condition location room staff,cleanliness staff room condition amenities value location,amenities condition location room staff,amenities condition location room staff,RIGHT,,
+R020,dev,3,location staff,staff location,,,RIGHT,,
+R021,dev,1,cleanliness noise room staff,cleanliness staff noise room,cleanliness noise room,cleanliness noise room staff,WRONG,,staff
+R022,dev,4,cleanliness food location room staff value,cleanliness staff room food value location,room,room,RIGHT,,
+R023,dev,5,amenities location room staff,staff room amenities food location,,,RIGHT,,
+R024,dev,5,condition food location room staff,staff room condition food location,condition,condition,RIGHT,,
+R025,dev,4,amenities food location room value,room amenities food value location,,,RIGHT,,
+R026,dev,4,amenities cleanliness food location noise room staff value,cleanliness staff noise room amenities food value location,,,RIGHT,,
+R027,dev,3,cleanliness condition food room staff value,cleanliness staff room condition food value,condition room,condition room,RIGHT,,
+R028,dev,2,condition room value,room condition value location,condition room value,condition location room value,WRONG,,location
+R029,dev,1,checkin cleanliness condition food room staff,cleanliness staff checkin room condition amenities food,checkin cleanliness condition food room,amenities checkin cleanliness condition food room,WRONG,,amenities
+R030,dev,5,amenities checkin food location room staff,staff checkin room amenities food location,,amenities,WRONG,,amenities
+R031,dev,3,food room staff,staff room food,food room staff,food room staff,RIGHT,,
+R032,dev,4,amenities cleanliness condition location room staff,cleanliness staff room condition amenities food location,,,RIGHT,,
+R033,dev,3,cleanliness condition location value,cleanliness noise room condition value location,condition,condition room,WRONG,,room
+R034,dev,4,cleanliness food location noise room,cleanliness noise room amenities food location,noise,noise,RIGHT,,
+R035,dev,3,cleanliness condition location room,cleanliness room condition location,cleanliness condition location,cleanliness condition location,RIGHT,,
+R036,dev,4,amenities cleanliness location room value,cleanliness staff room amenities food value location,amenities room value,amenities food room staff value,WRONG,,food staff
+R037,dev,4,amenities cleanliness location noise room value,cleanliness noise room amenities food value location,amenities noise,amenities,WRONG,noise,
+R038,dev,5,amenities condition location staff,staff room condition amenities,,,RIGHT,,
+R039,dev,1,condition noise room staff,staff noise room condition,condition noise room staff,condition noise room staff,RIGHT,,
+R040,dev,4,amenities location noise staff,staff noise amenities food location,,,RIGHT,,
+R041,test,5,cleanliness condition food location staff,cleanliness staff room food location,,,RIGHT,,
+R042,test,3,condition location room staff value,staff room condition location,condition room value,,WRONG,condition room value,
+R043,test,2,food location noise room staff value,staff noise room food value location,food noise room value,food location noise room staff value,WRONG,,location staff
+R044,test,3,amenities cleanliness condition food location room staff value,cleanliness staff room condition amenities food value location,amenities condition room,condition food,WRONG,amenities room,food
+R045,test,4,amenities checkin cleanliness condition food noise room,cleanliness checkin noise room condition amenities food,condition food noise room,amenities checkin condition room,WRONG,food noise,amenities checkin
+R046,test,5,amenities cleanliness food location staff,cleanliness staff amenities food location,,,RIGHT,,
+R047,test,3,noise room staff,staff noise room,noise room staff,noise room,WRONG,staff,
+R048,test,5,location staff,cleanliness staff value location,,,RIGHT,,
+R049,test,5,amenities cleanliness location staff,cleanliness staff room amenities food location,amenities,,WRONG,amenities,
+R050,test,4,amenities cleanliness condition food location room staff,cleanliness room condition amenities food value location,cleanliness room,,WRONG,cleanliness room,
+R051,test,1,amenities cleanliness condition location noise,cleanliness checkin room condition amenities value,amenities cleanliness condition location noise,amenities checkin cleanliness condition room value,WRONG,location noise,checkin room value
+R052,test,3,food staff value,staff checkin food value,food staff value,food staff value,RIGHT,,
+R053,test,2,amenities cleanliness condition noise room staff value,cleanliness staff room condition amenities value location,amenities cleanliness condition noise room staff value,amenities cleanliness condition location room value,WRONG,noise staff,location
+R054,test,5,amenities cleanliness food staff,cleanliness staff room amenities food value,,,RIGHT,,
+R055,test,5,amenities food location room,noise room amenities food location,,,RIGHT,,
+R056,test,4,condition location room staff,staff room location,condition,,WRONG,condition,
+R057,test,4,staff,staff,staff,staff,RIGHT,,
+R058,test,2,amenities checkin condition location room value,checkin room condition amenities value,condition room,amenities checkin condition room value,WRONG,,amenities checkin value
+R059,test,5,room staff,staff room,,,RIGHT,,
+R060,test,3,cleanliness food location room staff,cleanliness staff room condition amenities food location,food staff,amenities condition food room staff,WRONG,,amenities condition room
+R061,test,5,amenities food location,room food location,,,RIGHT,,
+R062,test,3,cleanliness condition location noise room value,cleanliness noise room condition food value location,cleanliness condition noise room,cleanliness condition noise,WRONG,room,
+R063,test,5,condition location noise room value,staff noise room food value location,,,RIGHT,,
+R064,test,2,condition location noise room staff value,staff noise room value location,condition noise room staff,location noise room staff value,WRONG,condition,location value
+R065,test,2,amenities condition location noise room staff value,staff checkin noise room condition amenities value location,amenities condition noise room,checkin condition location noise room value,WRONG,amenities,checkin location value
+R066,test,1,amenities cleanliness staff value,cleanliness staff room amenities value,amenities cleanliness staff value,amenities cleanliness room staff value,WRONG,,room
+R067,test,1,location room staff,staff room location,staff,staff,RIGHT,,
+R068,test,1,checkin cleanliness condition location noise room staff,cleanliness staff checkin noise room condition location,checkin cleanliness condition noise room staff,checkin cleanliness condition noise room staff,RIGHT,,
+R069,test,5,checkin cleanliness condition location noise room staff,cleanliness staff checkin noise room condition amenities food location,,amenities room,WRONG,,amenities room
+R070,test,4,cleanliness condition location noise staff value,cleanliness staff noise room value location,cleanliness condition location noise,noise,WRONG,cleanliness condition location,
+R071,test,5,staff,,,,RIGHT,,
+R072,test,2,cleanliness staff,cleanliness staff noise room value location,cleanliness,cleanliness location noise room value,WRONG,,location noise room value
+R073,test,3,checkin cleanliness condition food location room staff,cleanliness staff checkin room food location,checkin staff,staff,WRONG,checkin,
+R074,test,5,amenities cleanliness room staff,cleanliness staff room amenities,,,RIGHT,,
+R075,test,4,amenities checkin cleanliness condition food location staff value,cleanliness staff room condition amenities food value location,,,RIGHT,,
+R076,test,4,amenities cleanliness food location noise room value,cleanliness staff noise room amenities food value location,amenities,amenities noise room,WRONG,,noise room
+R077,test,5,cleanliness location staff,cleanliness staff room location,location,,WRONG,location,
+R078,test,4,checkin cleanliness condition food location room value,cleanliness checkin noise room condition amenities food value,condition room value,amenities checkin food value,WRONG,condition room,amenities checkin food
+R079,test,4,cleanliness food location room staff value,cleanliness room value location,value,,WRONG,value,
+R080,test,3,food location room staff,staff room food location,room,room,RIGHT,,
+R081,test,2,amenities condition location noise room,cleanliness staff room condition amenities location,condition noise room,amenities cleanliness condition location room staff,WRONG,noise,amenities cleanliness location staff
+R082,test,3,cleanliness condition room staff,cleanliness staff room condition location,condition,condition,RIGHT,,
+R083,test,2,condition noise room,noise room,condition noise room,noise room,WRONG,condition,
+R084,test,4,amenities checkin cleanliness condition food location room staff,cleanliness staff checkin room amenities food,room,,WRONG,room,
+R085,test,5,amenities food room staff,staff room amenities food,,,RIGHT,,
+R086,test,4,amenities checkin condition food location room staff,staff checkin room amenities food location,,,RIGHT,,
+R087,test,4,amenities cleanliness food staff,cleanliness staff room amenities food,cleanliness,cleanliness room,WRONG,,room
+R088,test,5,amenities cleanliness food location noise room value,cleanliness noise room amenities food value location,,,RIGHT,,
+R089,test,5,food location room staff,staff room location,,,RIGHT,,
+R090,test,5,cleanliness food location room staff,cleanliness staff room food location,,,RIGHT,,
+R091,test,4,amenities checkin location noise room staff,staff checkin noise room condition amenities location,room,condition room,WRONG,,condition
+R092,test,2,amenities cleanliness condition room staff,cleanliness staff checkin room condition amenities location,cleanliness condition room staff,checkin cleanliness condition location room staff,WRONG,,checkin location
+R093,test,1,food staff,staff food,food staff,food staff,RIGHT,,
+R094,test,3,amenities condition room staff,staff checkin room amenities,amenities condition room staff,checkin room staff,WRONG,amenities condition,checkin
+R095,test,4,amenities food location value,staff checkin amenities food value location,,,RIGHT,,
+R096,test,3,amenities food location noise room,noise room amenities food location,amenities food noise,amenities food noise,RIGHT,,
+R097,test,1,amenities condition food room staff,staff room condition amenities food,amenities condition food room staff,amenities condition food room staff,RIGHT,,
+R098,test,2,amenities cleanliness noise room staff,cleanliness noise room amenities,amenities cleanliness noise staff,amenities cleanliness noise room,WRONG,staff,room
+R099,test,1,checkin condition value,staff checkin room condition value,checkin,checkin condition value,WRONG,,condition value
+R100,test,5,cleanliness food location room staff,cleanliness staff noise room food location,,,RIGHT,,
